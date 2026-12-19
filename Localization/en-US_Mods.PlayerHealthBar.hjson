@@ -26,5 +26,10 @@ Configs: {
 			Label: Offset
 			Tooltip: How far in pixels from the player's center the bars will be shown (affected by zoom)
 		}
+
+		BarsOnTop: {
+			Label: Bars On Top
+			Tooltip: Display the Health and Mana bars above the player instead of below
+		}
 	}
 }

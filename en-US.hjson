@@ -2,31 +2,36 @@ Mods: {
 	PlayerBars: {
 		Configs: {
 			PlayerBarsConfig: {
+				DisplayName: Player Bars Config
+
 				Offset: {
-					Tooltip: ""
 					Label: Offset
+					Tooltip: How far in pixels from the player's center the bars will be shown (affected by zoom)
 				}
 
 				Scale: {
-					Tooltip: ""
 					Label: Scale
+					Tooltip: How big or small the bars are displayed
 				}
 
 				ShowHealthBar: {
-					Tooltip: ""
+					Tooltip: Show a health bar underneath the player
 					Label: Show Health Bar
 				}
 
-				DisplayName: Player Bars Config
-
 				ShowManaBar: {
 					Label: Show Mana Bar
-					Tooltip: ""
+					Tooltip: Show a mana bar underneath the player
 				}
 
 				AutoHideWhenFull: {
-					Label: Auto Hide When Full
-					Tooltip: ""
+					Label: Hide bars when full
+					Tooltip: Automatically hide any bar when they reach 100%
+				}
+
+				BarsOnTop: {
+					Label: Bars On Top
+					Tooltip: Display the Health and Mana bars above the player instead of below
 				}
 			}
 		}

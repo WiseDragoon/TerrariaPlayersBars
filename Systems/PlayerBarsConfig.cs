@@ -1,10 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using System.ComponentModel;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
-using Terraria;
+﻿using System.ComponentModel;
 using Terraria.ModLoader.Config;
 
 namespace PlayerBars.Systems {
@@ -19,6 +13,9 @@ namespace PlayerBars.Systems {
 
         [DefaultValue(false)]
         public bool AutoHideWhenFull;
+
+        [DefaultValue(false)]
+        public bool BarsOnTop;
 
         [Increment(0.1f)]
         [Range(0.5f, 3f)]
@@ -38,6 +35,7 @@ namespace PlayerBars.Systems {
             UI.BarsContainer.AutoHideOnFull = AutoHideWhenFull;
             UI.BarsContainer.ShowHealthBar = ShowHealthBar;
             UI.BarsContainer.ShowManaBar = ShowManaBar;
+            UI.BarsContainer.BarsOnTop = BarsOnTop;
         }
     }
 }

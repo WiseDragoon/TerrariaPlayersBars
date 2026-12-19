@@ -1,13 +1,24 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Project Sdk="Microsoft.NET.Sdk">
-  <Import Project="..\tModLoader.targets" />
+  <Import Project="..\..\..\Games\Steam\steamapps\common\tModLoader\tMLMod.targets" />
   <PropertyGroup>
     <AssemblyName>PlayerBars</AssemblyName>
-    <TargetFramework>net6.0</TargetFramework>
     <PlatformTarget>AnyCPU</PlatformTarget>
     <LangVersion>latest</LangVersion>
+    <Version>1.1.0</Version>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="tModLoader.CodeAssist" Version="0.1.*" />
+    <Reference Include="FNA">
+      <HintPath>..\..\..\Games\Steam\steamapps\common\tModLoader\Libraries\FNA\1.0.0\FNA.dll</HintPath>
+    </Reference>
+    <Reference Include="ReLogic">
+      <HintPath>..\..\..\Games\Steam\steamapps\common\tModLoader\Libraries\ReLogic\1.0.0\ReLogic.dll</HintPath>
+    </Reference>
+    <Reference Include="tModCodeAssist">
+      <HintPath>..\..\..\Games\Steam\steamapps\common\tModLoader\Libraries\tModCodeAssist\1.0.0\tModCodeAssist.dll</HintPath>
+    </Reference>
+    <Reference Include="tModLoader">
+      <HintPath>..\..\..\Games\Steam\steamapps\common\tModLoader\tModLoader.dll</HintPath>
+    </Reference>
   </ItemGroup>
 </Project>
